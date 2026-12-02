@@ -1,0 +1,327 @@
+main {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 12% 8%, rgba(42, 157, 118, 0.22), transparent 24rem),
+    radial-gradient(circle at 88% 28%, rgba(101, 184, 151, 0.16), transparent 26rem),
+    linear-gradient(135deg, #f8fbfa 0%, #edf5f1 100%);
+  padding-bottom: 48px;
+}
+
+.owner-header {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 32px 28px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.owner-header p {
+  margin: 0 0 4px;
+  color: #3d7867;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.owner-header .owner-summary,
+.header-business-details p {
+  margin: 4px 0;
+  color: #000;
+  font-size: calc(0.78rem + 4px);
+  font-weight: 400;
+  font-family: inherit;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+.owner-header .owner-summary {
+  margin-top: 4px;
+}
+
+.header-business-details {
+  margin-top: 0;
+}
+
+.header-business-details strong {
+  color: #3d7867;
+}
+
+.owner-summary strong,
+.header-business-details strong {
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: 700;
+  letter-spacing: inherit;
+}
+
+.owner-summary strong,
+.owner-summary span,
+.header-business-details span {
+  font-weight: 700;
+}
+
+.owner-summary span {
+  color: #000;
+}
+
+.owner-header .owner-summary strong {
+  color: #3d7867;
+}
+
+h1,
+h2 {
+  margin: 0;
+  color: #171717;
+  text-align: center;
+}
+
+h1 {
+  margin: 0;
+  padding: 0;
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+
+.licences {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 32px;
+  border: 1px solid rgba(34, 111, 88, 0.12);
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.82);
+  box-shadow: 0 18px 50px rgba(36, 83, 68, 0.10);
+  backdrop-filter: blur(12px);
+}
+
+.licences h2 {
+  margin-bottom: 24px;
+  font-size: clamp(1.25rem, 2vw, 1.75rem);
+  text-align: left;
+}
+
+.licence-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.licence-grid img {
+  width: min(100%, 700px);
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border: 1px solid #d9e8e2;
+  border-radius: 14px;
+  background: white;
+  box-shadow: 0 10px 30px rgba(36, 83, 68, 0.08);
+}
+
+.registration-certificate {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 32px;
+  border: 1px solid rgba(34, 111, 88, 0.12);
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.82);
+  box-shadow: 0 18px 50px rgba(36, 83, 68, 0.10);
+}
+
+.registration-certificate h2 {
+  margin-bottom: 24px;
+  font-size: clamp(1.25rem, 2vw, 1.75rem);
+  text-align: left;
+}
+
+.registration-certificate img {
+  width: min(100%, 700px);
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border: 1px solid #d9e8e2;
+  border-radius: 14px;
+  background: white;
+  box-shadow: 0 10px 30px rgba(36, 83, 68, 0.08);
+}
+
+.labour-license {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 32px;
+  border: 1px solid rgba(34, 111, 88, 0.12);
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.82);
+  box-shadow: 0 18px 50px rgba(36, 83, 68, 0.10);
+}
+
+.labour-license h2 {
+  margin-bottom: 24px;
+  font-size: clamp(1.25rem, 2vw, 1.75rem);
+  text-align: left;
+}
+
+.labour-license img {
+  width: min(100%, 700px);
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border: 1px solid #d9e8e2;
+  border-radius: 14px;
+  background: white;
+  box-shadow: 0 10px 30px rgba(36, 83, 68, 0.08);
+}
+
+.product-list {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 32px;
+  border: 1px solid rgba(34, 111, 88, 0.12);
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.82);
+  box-shadow: 0 18px 50px rgba(36, 83, 68, 0.10);
+}
+
+.product-list h2 {
+  margin-bottom: 24px;
+  font-size: clamp(1.25rem, 2vw, 1.75rem);
+  text-align: left;
+}
+
+.product-list-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: start;
+  column-gap: 32px;
+}
+
+.product-list-qr-column,
+.product-list-open {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.product-list-label {
+  display: block;
+  width: 222px;
+  min-height: 1.25em;
+  margin: 0 0 12px;
+}
+
+.product-list-qr {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 222px;
+  height: 222px;
+  padding: 20px;
+  border: 1px solid #d9e8e2;
+  border-radius: 18px;
+  background: #f7fbf9;
+}
+
+.product-list-open {
+  width: 100%;
+}
+
+.product-list-url-card {
+  width: 222px;
+  height: 222px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #d9e8e2;
+  border-radius: 18px;
+  background: #f7fbf9;
+  color: #17664d;
+  text-align: center;
+  text-decoration: none;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.product-list-url-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(36, 83, 68, 0.14);
+}
+
+.product-list-qr {
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+.product-list-qr:hover {
+  transform: translateY(-3px);
+}
+
+@media (max-width: 640px) {
+  .product-list-content {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+.business-details {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 28px 32px;
+  border-radius: 24px;
+  background: #17332d;
+  text-align: left;
+  color: white;
+  box-shadow: 0 18px 50px rgba(36, 83, 68, 0.16);
+}
+
+.business-details p {
+  margin: 8px 0;
+  color: white;
+}
+
+.licences,
+.registration-certificate,
+.labour-license,
+.product-list,
+.business-details {
+  margin-bottom: 24px;
+}
+
+@media (max-width: 1248px) {
+  .licences,
+  .registration-certificate,
+  .labour-license,
+  .product-list,
+  .business-details {
+    margin-inline: 24px;
+  }
+}
+
+@media (max-width: 800px) {
+  .licences,
+  .registration-certificate,
+  .labour-license,
+  .product-list,
+  .business-details {
+    margin-inline: 16px;
+  }
+
+  .licences,
+  .registration-certificate,
+  .labour-license,
+  .product-list {
+    padding: 20px;
+  }
+
+  h1 {
+    padding: 36px 16px 24px;
+  }
+}
+
+@media (max-width: 800px) {
+  .licence-grid {
+    grid-template-columns: 1fr;
+  }
+}
